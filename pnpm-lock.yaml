@@ -220,7 +220,7 @@ importers:
         specifier: ^17.14.0
         version: 17.14.0
       knip:
-        specifier: ^6.49.0
+        specifier: ^6.50.0
         version: 6.50.0
       prettier:
         specifier: ^3.10.1
