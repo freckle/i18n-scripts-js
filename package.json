@@ -41,7 +41,7 @@
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "knip": "^6.50.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9",
